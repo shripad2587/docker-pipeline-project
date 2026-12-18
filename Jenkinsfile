@@ -2,8 +2,8 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME = "devops-portfolio"
-        CONTAINER_NAME = "devops-container"
+        IMAGE_NAME = "devops-portfolio1"
+        CONTAINER_NAME = "devops-container1"
     }
 
     stages {
@@ -19,6 +19,10 @@ pipeline {
                 sh '''
                 pwd
                 ls -lrt
+                date
+                uname -a
+                cd /
+                mkdir harshvardhan
                 '''
             }
         }
