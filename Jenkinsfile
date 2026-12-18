@@ -21,7 +21,6 @@ pipeline {
                 ls -lrt
                 date
                 uname -a
-                sudo su
                 cd /home/ec2-user/
                 mkdir harshvardhan
                 '''
