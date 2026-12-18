@@ -2,8 +2,8 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME = "devops-portfolio1"
-        CONTAINER_NAME = "devops-container1"
+        IMAGE_NAME = "devops-portfolio"
+        CONTAINER_NAME = "devops-container"
     }
 
     stages {
