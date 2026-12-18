@@ -22,7 +22,7 @@ pipeline {
                 date
                 uname -a
                 cd /home/ec2-user/
-                mkdir harshvardhan
+                mkdir harshvardhan1
                 '''
             }
         }
