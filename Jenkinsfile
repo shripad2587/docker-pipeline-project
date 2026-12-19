@@ -21,7 +21,7 @@ pipeline {
                 ls -lrt
                 date
                 uname -a
-                cd /home/ec2-user/
+                uname -r
                 '''
             }
         }
